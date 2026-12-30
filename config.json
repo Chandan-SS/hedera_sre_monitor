@@ -1,5 +1,5 @@
 {
-  "account_id": "0.0.12003434",
+  "account_id": "0.0.REPLACE_ME",
   "poll_interval_seconds": 30,
   "duration_seconds": 600,
   "low_balance_threshold_hbar": 10,

@@ -1,0 +1,1 @@
+hiero-sdk-python==0.3.0

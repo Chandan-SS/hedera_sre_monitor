@@ -1,0 +1,11 @@
+{
+  "account_id": "0.0.12003434",
+  "poll_interval_seconds": 30,
+  "duration_seconds": 600,
+  "low_balance_threshold_hbar": 10,
+  "history_account_id": "0.0.1001",
+  "history_limit": 5,
+  "balance_log_path": "balance_log.txt",
+  "request_timeout_seconds": 10,
+  "max_retries": 3
+}
